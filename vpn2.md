@@ -21,9 +21,11 @@
 
 ## 二、同事电脑设置（使用方）
 
-> 前提：同事必须和你连在**同一个办公室网络**上。
+> 前提：同事必须和你连在**同一个办公室网络**上。 关闭对方的其他vpn避免冲突。
 
-### Windows 10 / 11
+### Windows 10 / 11（联想/Thinkpad）
+<img width="1462" height="992" alt="IMG_20220504_003150939" src="https://github.com/user-attachments/assets/fe206c21-a81f-4ac5-8bbd-b5ff29e2dc81" />
+
 1. 打开 **设置 → 网络和 Internet → 代理**。
 2. 找到"手动设置代理"，点 **设置** 或 **编辑**，打开"使用代理服务器"。
 3. 填写：
@@ -32,6 +34,8 @@
 4. 点 **保存**。
 
 ### macOS
+<img width="770" height="526" alt="image" src="https://github.com/user-attachments/assets/17d00a39-c0ed-458a-8152-d984795455b2" />
+
 1. 打开 **系统设置 → Wi-Fi**，在当前连接的 Wi-Fi 右边点 **详细信息…**。
    - 如果用的是网线，就进 **系统设置 → 网络 → 以太网 → 详细信息…**。
 2. 左侧选 **代理**。
