@@ -7,7 +7,8 @@
 ## 一、在你的电脑上（共享方）
 
 ### 1. 打开代理共享，记下小火箭的ip和端口
-<img width="1827" height="764" alt="image" src="https://github.com/user-attachments/assets/787c1263-f06e-40d7-88da-01877f2d46fd" />
+<img width="1827" height="764" alt="745151507-787c1263-f06e-40d7-88da-01877f2d46fd" src="https://github.com/user-attachments/assets/15eebec8-d396-446c-aa53-999e39780330" />
+
 
 
 1. 打开 Shadowrocket，确认已经连上，能正常翻墙。
